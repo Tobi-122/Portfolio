@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+<header class="header">
+  <nav class="nav">
+    <h1 class="logo">Amos Tobi</h1>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-toggle">☰</div>
+    <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h2>Hi, I'm <span id="typing-text"></span></h2>
+  <p>A Creative Website Developer & Designer</p>
+  <button class="btn">View My Work</button>
+</section>
+
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <p>I’m a creative front-end developer who enjoys turning ideas into clean, interactive digital experiences. 
+    I focus on building responsive, visually engaging interfaces that feel smooth, intuitive, and alive.
+     I care deeply about details, performance, and user experience, and I’m constantly learning new technologies to 
+     push my work further. My goal is simple: create products that look great, work flawlessly, and leave a strong
+      impression.</p>
+</section>
+
+<section id="projects" class="projects">
+  <h2>Projects</h2>
+  <div class="project-grid">
+    <div class="project-card">Project One</div>
+    <div class="project-card">Project Two</div>
+    <div class="project-card">Project Three</div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <form id="contact-form" action="https://formspree.io/f/xykgboak" method="POST">
+
+   <input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<textarea name="message" placeholder="Your Message"></textarea>
+
+    <button type="submit" id="send-btn" class="btn">Send</button>
+  </form>
+  <p id="form-status"></p>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Tobi Amos. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
